@@ -1,0 +1,23 @@
+:root {
+  --color-background: #1a1d21;
+  --color-surface: #23272f;
+  --color-header: rgba(26, 29, 33, 0.88);
+
+  --color-primary: #d4af37;
+
+  --color-text: #f7f7f5;
+  --color-text-secondary: #b8bcc5;
+
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  --container-width: 1400px;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --transition-fast: 150ms ease;
+  --transition-default: 300ms ease;
+  --transition-slow: 600ms ease;
+}
