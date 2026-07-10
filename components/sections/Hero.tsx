@@ -123,14 +123,15 @@ export default function Hero() {
 
           <div
             className="
-              mt-24
-              sm:mt-28
+              mt-16
+              sm:mt-20
               rounded-[34px]
               border
               border-[#D4AF37]/80
               bg-transparent
-              p-4
-              sm:p-7
+              p-6
+              sm:p-8
+              lg:p-9
               transition-all
               duration-500
               hover:bg-[#D4AF37]
@@ -146,7 +147,8 @@ export default function Hero() {
                 border
                 border-white/10
                 bg-white/5
-                p-4
+                p-6
+                sm:p-7
                 backdrop-blur-xl
                 sm:grid-cols-3
                 sm:gap-0
