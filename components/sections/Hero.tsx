@@ -123,8 +123,8 @@ export default function Hero() {
 
           <div
             className="
-              mt-16
-              sm:mt-20
+              mt-40
+              sm:mt-40
               rounded-[34px]
               border
               border-[#D4AF37]/80
