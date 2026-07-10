@@ -44,10 +44,8 @@ export default function Navigation() {
   const { activeSection } = useActiveSection();
 
   return (
-    <nav className="hidden xl:flex items-center gap-10">
-
+    <nav className="hidden xl:flex items-center gap-6 2xl:gap-10">
       {navigation.map((item) => {
-
         const active = activeSection === item.id;
 
         return (
@@ -56,9 +54,12 @@ export default function Navigation() {
             href={item.href}
             className={`
               relative
-              text-sm
+              whitespace-nowrap
+              text-[13px]
+              2xl:text-sm
               uppercase
-              tracking-[0.22em]
+              tracking-[0.16em]
+              2xl:tracking-[0.22em]
               transition-all
               duration-300
               after:absolute
@@ -79,7 +80,6 @@ export default function Navigation() {
           </a>
         );
       })}
-
     </nav>
   );
 }

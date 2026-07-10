@@ -13,9 +13,8 @@ export default function Header() {
     <header
       className={`
         fixed
+        inset-x-0
         top-0
-        left-0
-        right-0
         z-50
         transition-all
         duration-500
@@ -30,9 +29,12 @@ export default function Header() {
         className="
           mx-auto
           flex
+          h-20
           max-w-[1440px]
           items-center
-          px-6
+          justify-between
+          px-4
+          sm:px-6
           md:px-8
           lg:px-10
           xl:px-12
@@ -45,11 +47,7 @@ export default function Header() {
             flex-shrink-0
             transition-all
             duration-500
-            ${
-              isScrolled
-                ? "scale-90 py-4"
-                : "scale-100 py-6"
-            }
+            ${isScrolled ? "scale-90" : "scale-100"}
           `}
         >
           <Logo />
@@ -57,16 +55,14 @@ export default function Header() {
 
         {/* Navigation */}
 
-        <div className="ml-16 flex flex-1 justify-center">
+        <div className="hidden xl:flex flex-1 justify-center px-10">
           <Navigation />
         </div>
 
         {/* Right Side */}
 
-        <div className="ml-10 flex flex-shrink-0 items-center">
-
+        <div className="flex flex-shrink-0 items-center gap-4">
           <div className="hidden xl:flex flex-col gap-1">
-
             <a
               href="https://wa.me/37124895504"
               target="_blank"
@@ -100,11 +96,9 @@ export default function Header() {
             >
               Telegram
             </a>
-
           </div>
 
           <MobileMenu />
-
         </div>
       </div>
     </header>

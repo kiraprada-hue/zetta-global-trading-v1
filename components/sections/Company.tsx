@@ -12,17 +12,35 @@ export default function Company() {
     >
       <FadeIn>
 
-        <div className="grid items-center gap-20 lg:grid-cols-2">
+        <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
 
           {/* LEFT */}
 
           <div>
 
-            <p className="mb-5 text-sm uppercase tracking-[0.35em] text-[#D4AF37]">
+            <p
+              className="
+                mb-5
+                text-xs
+                sm:text-sm
+                uppercase
+                tracking-[0.28em]
+                text-[#D4AF37]
+              "
+            >
               Company
             </p>
 
-            <h2 className="max-w-xl text-5xl font-semibold leading-tight text-white">
+            <h2
+              className="
+                max-w-xl
+                text-4xl
+                font-semibold
+                leading-tight
+                text-white
+                sm:text-5xl
+              "
+            >
               Trusted
               <br />
               International
@@ -30,14 +48,24 @@ export default function Company() {
               Trading Partner
             </h2>
 
-            <p className="mt-8 max-w-lg text-lg leading-9 text-white/70">
+            <p
+              className="
+                mt-7
+                max-w-lg
+                text-base
+                leading-8
+                text-white/70
+                sm:text-lg
+                sm:leading-9
+              "
+            >
               We connect manufacturers, suppliers and buyers
               through reliable sourcing, procurement and
               international trade solutions tailored for
               long-term business success.
             </p>
 
-            <div className="mt-12">
+            <div className="mt-10">
               <Button href="#products">
                 Explore Products
               </Button>
@@ -48,41 +76,42 @@ export default function Company() {
           {/* RIGHT */}
 
           <div
-  className="
-    rounded-[40px]
-    border
-    border-white/10
-    bg-white/5
-    p-10
-    backdrop-blur-xl
-    shadow-[0_25px_80px_rgba(0,0,0,0.35)]
-    transition-all
-    duration-500
-    hover:bg-white/8
-    hover:border-[#D4AF37]/25
-    hover:shadow-[0_35px_90px_rgba(212,175,55,0.12)]
-  "
->
+            className="
+              rounded-3xl
+              border
+              border-white/10
+              bg-white/5
+              p-6
+              sm:p-8
+              lg:p-10
+              backdrop-blur-xl
+              shadow-[0_25px_80px_rgba(0,0,0,0.35)]
+              transition-all
+              duration-500
+              hover:bg-white/8
+              hover:border-[#D4AF37]/25
+            "
+          >
 
             {/* Partnership */}
 
-            <div className="group flex items-start gap-6">
+            <div className="group flex items-start gap-4 sm:gap-6">
 
               <Image
                 src="/images/icons/partnership.png"
                 alt="Partnership"
                 width={64}
                 height={64}
-                className="transition-transform duration-500 group-hover:scale-110"
+                className="h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-500 group-hover:scale-110"
               />
 
               <div>
 
-                <h3 className="text-2xl font-semibold text-white">
+                <h3 className="text-xl sm:text-2xl font-semibold text-white">
                   Long-Term Partnerships
                 </h3>
 
-                <p className="mt-3 leading-8 text-white/65">
+                <p className="mt-3 leading-7 sm:leading-8 text-white/65">
                   Building trusted relationships with suppliers,
                   manufacturers and customers worldwide.
                 </p>
@@ -91,27 +120,27 @@ export default function Company() {
 
             </div>
 
-            <div className="my-10 h-px bg-white/10" />
+            <div className="my-8 sm:my-10 h-px bg-white/10" />
 
             {/* Experience */}
 
-            <div className="group flex items-start gap-6">
+            <div className="group flex items-start gap-4 sm:gap-6">
 
               <Image
                 src="/images/icons/experience.png"
                 alt="Experience"
                 width={64}
                 height={64}
-                className="transition-transform duration-500 group-hover:scale-110"
+                className="h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-500 group-hover:scale-110"
               />
 
               <div>
 
-                <h3 className="text-2xl font-semibold text-white">
+                <h3 className="text-xl sm:text-2xl font-semibold text-white">
                   International Experience
                 </h3>
 
-                <p className="mt-3 leading-8 text-white/65">
+                <p className="mt-3 leading-7 sm:leading-8 text-white/65">
                   Deep understanding of global procurement,
                   logistics and international trade operations.
                 </p>
@@ -120,27 +149,27 @@ export default function Company() {
 
             </div>
 
-            <div className="my-10 h-px bg-white/10" />
+            <div className="my-8 sm:my-10 h-px bg-white/10" />
 
             {/* Quality */}
 
-            <div className="group flex items-start gap-6">
+            <div className="group flex items-start gap-4 sm:gap-6">
 
               <Image
                 src="/images/icons/quality.png"
                 alt="Quality"
                 width={64}
                 height={64}
-                className="transition-transform duration-500 group-hover:scale-110"
+                className="h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-500 group-hover:scale-110"
               />
 
               <div>
 
-                <h3 className="text-2xl font-semibold text-white">
+                <h3 className="text-xl sm:text-2xl font-semibold text-white">
                   Quality Assurance
                 </h3>
 
-                <p className="mt-3 leading-8 text-white/65">
+                <p className="mt-3 leading-7 sm:leading-8 text-white/65">
                   Every supplier is carefully selected to ensure
                   reliability, consistency and premium standards.
                 </p>

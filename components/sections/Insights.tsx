@@ -33,19 +33,47 @@ export default function Insights() {
     <Section id="insights">
       <FadeIn>
 
-        <div className="mb-20">
+        <div className="mb-14 sm:mb-20">
 
-          <p className="mb-4 text-sm uppercase tracking-[0.35em] text-[#D4AF37]">
+          <p
+            className="
+              mb-4
+              text-xs
+              sm:text-sm
+              uppercase
+              tracking-[0.28em]
+              text-[#D4AF37]
+            "
+          >
             Insights
           </p>
 
-          <h2 className="max-w-4xl text-5xl font-semibold leading-tight text-white">
+          <h2
+            className="
+              max-w-4xl
+              text-4xl
+              sm:text-5xl
+              font-semibold
+              leading-tight
+              text-white
+            "
+          >
             Industry Expertise That
             <br />
             Drives Global Trade
           </h2>
 
-          <p className="mt-6 max-w-3xl text-lg leading-9 text-white/70">
+          <p
+            className="
+              mt-6
+              max-w-3xl
+              text-base
+              sm:text-lg
+              leading-8
+              sm:leading-9
+              text-white/70
+            "
+          >
             Combining market knowledge, international experience and
             strategic sourcing to create reliable long-term trading
             partnerships worldwide.
@@ -53,7 +81,7 @@ export default function Insights() {
 
         </div>
 
-        <div className="grid gap-8 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2">
 
           {insights.map((item) => (
 
@@ -61,11 +89,13 @@ export default function Insights() {
               key={item.title}
               className="
                 group
-                rounded-[32px]
+                rounded-3xl
                 border
                 border-white/10
                 bg-[#20242A]
-                p-10
+                p-6
+                sm:p-8
+                lg:p-10
                 transition-all
                 duration-500
                 hover:-translate-y-1
@@ -77,7 +107,7 @@ export default function Insights() {
 
               <div
                 className="
-                  mb-6
+                  mb-5
                   h-[2px]
                   w-12
                   bg-[#D4AF37]
@@ -87,11 +117,20 @@ export default function Insights() {
                 "
               />
 
-              <h3 className="text-2xl font-semibold text-white">
+              <h3 className="text-xl sm:text-2xl font-semibold text-white">
                 {item.title}
               </h3>
 
-              <p className="mt-6 leading-8 text-white/65">
+              <p
+                className="
+                  mt-5
+                  text-sm
+                  sm:text-base
+                  leading-7
+                  sm:leading-8
+                  text-white/65
+                "
+              >
                 {item.text}
               </p>
 

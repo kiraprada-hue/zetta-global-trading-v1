@@ -4,41 +4,13 @@ import { useEffect, useState } from "react";
 import useActiveSection from "@/components/hooks/useActiveSection";
 
 const navigation = [
-  {
-    name: "Home",
-    href: "#home",
-    id: "home",
-  },
-  {
-    name: "Company",
-    href: "#company",
-    id: "company",
-  },
-  {
-    name: "Products",
-    href: "#products",
-    id: "products",
-  },
-  {
-    name: "Services",
-    href: "#services",
-    id: "services",
-  },
-  {
-    name: "Markets",
-    href: "#markets",
-    id: "markets",
-  },
-  {
-    name: "Insights",
-    href: "#insights",
-    id: "insights",
-  },
-  {
-    name: "Contact",
-    href: "#contact",
-    id: "contact",
-  },
+  { name: "Home", href: "#home", id: "home" },
+  { name: "Company", href: "#company", id: "company" },
+  { name: "Products", href: "#products", id: "products" },
+  { name: "Services", href: "#services", id: "services" },
+  { name: "Markets", href: "#markets", id: "markets" },
+  { name: "Insights", href: "#insights", id: "insights" },
+  { name: "Contact", href: "#contact", id: "contact" },
 ];
 
 export default function MobileMenu() {
@@ -65,8 +37,10 @@ export default function MobileMenu() {
         className="
           xl:hidden
           flex
-          h-11
-          w-11
+          h-10
+          w-10
+          sm:h-11
+          sm:w-11
           items-center
           justify-center
           rounded-xl
@@ -78,6 +52,7 @@ export default function MobileMenu() {
           duration-300
           hover:border-[#D4AF37]
           hover:text-[#D4AF37]
+          active:scale-95
         "
       >
         <svg
@@ -110,7 +85,7 @@ export default function MobileMenu() {
           inset-0
           z-[100]
           transition-all
-          duration-500
+          duration-300
           ${
             open
               ? "pointer-events-auto opacity-100"
@@ -130,14 +105,16 @@ export default function MobileMenu() {
             top-0
             flex
             h-full
-            w-[320px]
+            w-full
+            max-w-[340px]
             flex-col
             border-l
             border-white/10
             bg-[#121417]
-            p-8
+            px-8
+            py-10
             transition-transform
-            duration-500
+            duration-300
             ${
               open
                 ? "translate-x-0"
@@ -145,14 +122,12 @@ export default function MobileMenu() {
             }
           `}
         >
-          <div className="mb-12 text-2xl font-semibold text-white">
+          <div className="mb-10 text-2xl font-semibold text-white">
             Menu
           </div>
 
-          <nav className="flex flex-col gap-7">
-
+          <nav className="flex flex-col gap-6">
             {navigation.map((item) => {
-
               const active = activeSection === item.id;
 
               return (
@@ -161,7 +136,8 @@ export default function MobileMenu() {
                   href={item.href}
                   onClick={closeMenu}
                   className={`
-                    text-lg
+                    text-base
+                    sm:text-lg
                     uppercase
                     tracking-[0.18em]
                     transition-all
@@ -176,13 +152,10 @@ export default function MobileMenu() {
                   {item.name}
                 </a>
               );
-
             })}
-
           </nav>
 
-          <div className="mt-auto space-y-5 pt-12">
-
+          <div className="mt-auto space-y-5 pt-10">
             <a
               href="https://wa.me/37124895504"
               target="_blank"
@@ -200,11 +173,8 @@ export default function MobileMenu() {
             >
               Telegram
             </a>
-
           </div>
-
         </div>
-
       </div>
     </>
   );

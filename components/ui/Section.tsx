@@ -20,7 +20,10 @@ export default function Section({
   return (
     <section
       id={id}
-      className={`${noPadding ? "" : "py-24 lg:py-32"} ${className}`}
+      className={`
+        ${noPadding ? "" : "py-16 sm:py-20 lg:py-28 xl:py-32"}
+        ${className}
+      `}
     >
       <Container className={containerClassName}>
         {children}

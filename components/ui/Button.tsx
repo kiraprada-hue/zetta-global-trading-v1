@@ -14,8 +14,24 @@ export default function Button({
   variant = "primary",
   className = "",
 }: ButtonProps) {
-  const baseClasses =
-    "inline-flex items-center justify-center rounded-xl px-7 py-3.5 text-sm font-semibold transition-all duration-300";
+  const baseClasses = `
+    inline-flex
+    items-center
+    justify-center
+    rounded-xl
+    px-5
+    py-3
+    sm:px-6
+    sm:py-3.5
+    lg:px-7
+    text-sm
+    sm:text-base
+    font-semibold
+    whitespace-nowrap
+    transition-all
+    duration-300
+    active:scale-95
+  `;
 
   const variants = {
     primary:
@@ -35,5 +51,9 @@ export default function Button({
     );
   }
 
-  return <button className={classes}>{children}</button>;
+  return (
+    <button type="button" className={classes}>
+      {children}
+    </button>
+  );
 }

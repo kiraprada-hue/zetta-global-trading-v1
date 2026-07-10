@@ -14,7 +14,16 @@ export default function Logo() {
         width={300}
         height={64}
         priority
-        className="h-16 w-auto object-contain"
+        className="
+          h-10
+          w-auto
+          object-contain
+          sm:h-12
+          md:h-14
+          lg:h-16
+          transition-all
+          duration-300
+        "
       />
     </Link>
   );

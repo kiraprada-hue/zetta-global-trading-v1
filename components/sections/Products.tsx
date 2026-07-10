@@ -47,24 +47,52 @@ export default function Products() {
     <Section id="products">
       <FadeIn>
 
-        <div className="mb-20">
+        <div className="mb-14 sm:mb-20">
 
-          <p className="mb-4 text-sm uppercase tracking-[0.35em] text-[#D4AF37]">
+          <p
+            className="
+              mb-4
+              text-xs
+              sm:text-sm
+              uppercase
+              tracking-[0.28em]
+              text-[#D4AF37]
+            "
+          >
             Products
           </p>
 
-          <h2 className="max-w-3xl text-5xl font-semibold leading-tight text-white">
+          <h2
+            className="
+              max-w-3xl
+              text-4xl
+              font-semibold
+              leading-tight
+              text-white
+              sm:text-5xl
+            "
+          >
             Products We Source & Supply
           </h2>
 
-          <p className="mt-6 max-w-2xl text-lg leading-9 text-white/70">
+          <p
+            className="
+              mt-6
+              max-w-2xl
+              text-base
+              leading-8
+              text-white/70
+              sm:text-lg
+              sm:leading-9
+            "
+          >
             Reliable sourcing across multiple industries with trusted
             manufacturers and long-term partners.
           </p>
 
         </div>
 
-        <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
 
           {products.map((item) => (
 
@@ -73,7 +101,7 @@ export default function Products() {
               className="
                 group
                 overflow-hidden
-                rounded-[32px]
+                rounded-3xl
                 border
                 border-white/10
                 bg-[#20242A]
@@ -85,15 +113,13 @@ export default function Products() {
               "
             >
 
-              <div className="relative h-72 overflow-hidden">
+              <div className="relative h-56 sm:h-64 lg:h-72 overflow-hidden">
 
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
-                  sizes="(max-width:768px) 100vw,
-                         (max-width:1280px) 50vw,
-                         33vw"
+                  sizes="(max-width:768px) 100vw,(max-width:1280px) 50vw,33vw"
                   className="
                     object-cover
                     transition-transform
@@ -110,38 +136,16 @@ export default function Products() {
                     from-black/80
                     via-black/20
                     to-transparent
-                    transition-all
-                    duration-500
-                    group-hover:from-black/55
-                    group-hover:via-black/5
-                  "
-                />
-
-                <div
-                  className="
-                    absolute
-                    inset-0
-                    bg-[#D4AF37]/0
-                    transition-all
-                    duration-500
-                    group-hover:bg-[#D4AF37]/10
                   "
                 />
 
               </div>
 
-              <div
-                className="
-                  p-8
-                  transition-all
-                  duration-500
-                  group-hover:bg-white/[0.02]
-                "
-              >
+              <div className="p-6 sm:p-8">
 
                 <div
                   className="
-                    mb-6
+                    mb-5
                     h-[2px]
                     w-12
                     bg-[#D4AF37]
@@ -151,29 +155,32 @@ export default function Products() {
                   "
                 />
 
-                <h3 className="text-2xl font-semibold text-white">
+                <h3 className="text-xl sm:text-2xl font-semibold text-white">
                   {item.title}
                 </h3>
 
-                <p className="mt-4 leading-8 text-white/65">
+                <p
+                  className="
+                    mt-4
+                    text-sm
+                    leading-7
+                    text-white/65
+                    sm:text-base
+                    sm:leading-8
+                  "
+                >
                   {item.description}
                 </p>
 
-                <div
-                  className="
-                    mt-8
-                    flex
-                    items-center
-                    gap-3
-                  "
-                >
+                <div className="mt-7 flex items-center gap-3">
 
                   <span
                     className="
-                      text-sm
+                      text-xs
+                      sm:text-sm
                       font-semibold
                       uppercase
-                      tracking-[0.25em]
+                      tracking-[0.20em]
                       text-[#D4AF37]
                       opacity-0
                       transition-all
@@ -186,7 +193,7 @@ export default function Products() {
 
                   <span
                     className="
-                      text-xl
+                      text-lg
                       text-[#D4AF37]
                       opacity-0
                       transition-all
