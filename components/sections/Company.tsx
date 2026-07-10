@@ -90,6 +90,8 @@ export default function Company() {
               duration-500
               hover:bg-white/8
               hover:border-[#D4AF37]/25
+              flex
+              flex-col
             "
           >
 
@@ -120,7 +122,7 @@ export default function Company() {
 
             </div>
 
-            <div className="my-8 sm:my-10 h-px bg-white/10" />
+            <div className="my-6 sm:my-8 h-px bg-white/10" />
 
             {/* Experience */}
 
@@ -149,7 +151,7 @@ export default function Company() {
 
             </div>
 
-            <div className="my-8 sm:my-10 h-px bg-white/10" />
+            <div className="my-10 sm:my-12 h-px bg-white/10" />
 
             {/* Quality */}
 

@@ -109,7 +109,6 @@ export default function Hero() {
               sm:flex-wrap
             "
           >
-
             <Button href="#contact">
               Contact Us
             </Button>
@@ -120,111 +119,130 @@ export default function Hero() {
             >
               Learn More
             </Button>
-
           </div>
+
           <div
             className="
-              mt-12
-              grid
-              grid-cols-1
-              gap-4
-              sm:grid-cols-3
+              mt-16
+              sm:mt-20
+              rounded-[34px]
+              border
+              border-[#D4AF37]/80
+              bg-transparent
+              p-4
+              sm:p-7
+              transition-all
+              duration-500
+              hover:bg-[#D4AF37]
+              hover:border-[#D4AF37]
             "
           >
-
             <div
               className="
-                flex
-                items-center
+                grid
+                grid-cols-1
                 gap-4
-                rounded-2xl
+                rounded-[28px]
                 border
                 border-white/10
                 bg-white/5
-                p-5
+                p-4
                 backdrop-blur-xl
+                sm:grid-cols-3
+                sm:gap-0
               "
             >
-              <img
-                src="/images/icons/globe.png"
-                alt=""
-                className="h-11 w-11 flex-shrink-0"
-              />
+              <div
+                className="
+                  flex
+                  items-center
+                  gap-4
+                  rounded-2xl
+                  p-5
+                "
+              >
+                <img
+                  src="/images/icons/globe.png"
+                  alt=""
+                  className="h-11 w-11 flex-shrink-0"
+                />
 
-              <div>
-                <p className="text-2xl font-semibold text-white">
-                  50+
-                </p>
+                <div>
+                  <p className="text-2xl font-semibold text-white">
+                    50+
+                  </p>
 
-                <p className="text-sm text-white/60">
-                  Global Markets
-                </p>
+                  <p className="text-sm text-white/60">
+                    Global Markets
+                  </p>
+                </div>
               </div>
-            </div>
+                            <div
+                className="
+                  flex
+                  items-center
+                  gap-4
+                  border-t
+                  border-white/10
+                  p-5
+                  sm:border-t-0
+                  sm:border-l
+                "
+              >
+                <img
+                  src="/images/icons/network.png"
+                  alt=""
+                  className="h-11 w-11 flex-shrink-0"
+                />
 
-            <div
-              className="
-                flex
-                items-center
-                gap-4
-                rounded-2xl
-                border
-                border-white/10
-                bg-white/5
-                p-5
-                backdrop-blur-xl
-              "
-            >
-              <img
-                src="/images/icons/network.png"
-                alt=""
-                className="h-11 w-11 flex-shrink-0"
-              />
+                <div>
+                  <p className="text-2xl font-semibold text-white">
+                    100+
+                  </p>
 
-              <div>
-                <p className="text-2xl font-semibold text-white">
-                  100+
-                </p>
-
-                <p className="text-sm text-white/60">
-                  Trusted Partners
-                </p>
+                  <p className="text-sm text-white/60">
+                    Trusted Partners
+                  </p>
+                </div>
               </div>
-            </div>
 
-            <div
-              className="
-                flex
-                items-center
-                gap-4
-                rounded-2xl
-                border
-                border-white/10
-                bg-white/5
-                p-5
-                backdrop-blur-xl
-              "
-            >
-              <img
-                src="/images/icons/shield.png"
-                alt=""
-                className="h-11 w-11 flex-shrink-0"
-              />
+              <div
+                className="
+                  flex
+                  items-center
+                  gap-4
+                  border-t
+                  border-white/10
+                  p-5
+                  sm:border-t-0
+                  sm:border-l
+                "
+              >
+                <img
+                  src="/images/icons/shield.png"
+                  alt=""
+                  className="h-11 w-11 flex-shrink-0"
+                />
 
-              <div>
-                <p className="text-2xl font-semibold text-white">
-                  24/7
-                </p>
+                <div>
+                  <p className="text-2xl font-semibold text-white">
+                    24/7
+                  </p>
 
-                <p className="text-sm text-white/60">
-                  Business Support
-                </p>
+                  <p className="text-sm text-white/60">
+                    Business Support
+                  </p>
+                </div>
               </div>
+
             </div>
 
           </div>
+
         </div>
+
       </div>
+
     </section>
   );
 }
